@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#1E40AF;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#2563EB;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+
+  <!-- App icon background -->
+  <rect width="200" height="200" rx="44" fill="url(#bgGrad)"/>
+
+  <!-- House structure -->
+  <g transform="translate(30, 10)">
+    <!-- Roof -->
+    <path d="M10,80 L70,30 L130,80" fill="none" stroke="white" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+
+    <!-- House body -->
+    <rect x="22" y="78" width="96" height="72" rx="8" fill="white" opacity="0.12"/>
+    <rect x="22" y="78" width="96" height="72" rx="8" fill="none" stroke="white" stroke-width="5"/>
+
+    <!-- Heart inside house — centered in box (box y=78–150, center=114) -->
+    <path d="M70,104 C70,96 63,90 56,90 C49,90 42,96 42,104 C42,120 70,138 70,138 C70,138 98,120 98,104 C98,96 91,90 84,90 C77,90 70,96 70,104 Z"
+          fill="white"/>
+    <path d="M70,104 C70,96 63,90 56,90 C49,90 42,96 42,104 C42,120 70,138 70,138 C70,138 98,120 98,104 C98,96 91,90 84,90 C77,90 70,96 70,104 Z"
+          fill="none" stroke="white" stroke-width="4"/>
+
+    <!-- Pulse line — centered with heart, extending beyond house walls -->
+    <polyline points="-12,114 10,114 22,114 46,114 54,114 60,98 68,130 75,108 80,120 84,114 96,114 118,114 152,114"
+             fill="none" stroke="#FBBF24" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+</svg>
