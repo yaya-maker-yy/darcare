@@ -11,11 +11,11 @@ import Avatar from "@/components/ui/Avatar";
 import { Star, MapPin, Clock, ChevronRight, ChevronLeft } from "lucide-react";
 
 const schedule = [
-  { time: "9:00 AM", service: "IM Injection", patient: "Yaya E.", type: "on-call" as const },
-  { time: "10:30 AM", service: "Wound Dressing", patient: "Ahmed M.", type: "scheduled" as const },
-  { time: "1:00 PM", service: "Vitals Check", patient: "Layla K.", type: "on-call" as const },
-  { time: "3:00 PM", service: "IV Drip", patient: "Omar S.", type: "scheduled" as const },
-  { time: "5:00 PM", service: "Blood Draw", patient: "Hana R.", type: "on-call" as const },
+  { id: "job-001", time: "9:00 AM", service: "IM Injection", patient: "Yaya E.", type: "on-call" as const },
+  { id: "job-002", time: "10:30 AM", service: "Wound Dressing", patient: "Ahmed M.", type: "scheduled" as const },
+  { id: "job-003", time: "1:00 PM", service: "Vitals Check", patient: "Layla K.", type: "on-call" as const },
+  { id: "job-004", time: "3:00 PM", service: "IV Drip", patient: "Omar S.", type: "scheduled" as const },
+  { id: "job-005", time: "5:00 PM", service: "Blood Draw", patient: "Hana R.", type: "on-call" as const },
 ];
 
 export default function ProviderDashboard() {
@@ -124,11 +124,12 @@ export default function ProviderDashboard() {
             {t("provider_app.todays_schedule")}
           </h2>
           <div className="space-y-2">
-            {schedule.map((item, idx) => (
+            {schedule.map((item) => (
               <Card
-                key={idx}
+                key={item.id}
                 accentColor={item.type === "on-call" ? "#3B82F6" : "#10B981"}
-                className="flex items-center justify-between py-3"
+                className="flex items-center justify-between py-3 cursor-pointer"
+                onClick={() => router.push(`/provider/job/${item.id}`)}
               >
                 <div className="flex items-center gap-3 flex-1 min-w-0">
                   <span className="text-xs font-medium text-slate-400 w-16 shrink-0">

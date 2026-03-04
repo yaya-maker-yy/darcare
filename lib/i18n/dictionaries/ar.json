@@ -152,6 +152,21 @@
     "language": "اللغة",
     "sign_out": "تسجيل الخروج"
   },
+  "provider_profile": {
+    "title": "الملف الشخصي",
+    "credentials": "الشهادات والتراخيص",
+    "availability": "أوقات التوفر",
+    "documents": "المستندات",
+    "payments": "إعدادات الدفع",
+    "notifications": "الإشعارات",
+    "help": "المساعدة والدعم",
+    "privacy": "إعدادات الخصوصية",
+    "language": "اللغة",
+    "sign_out": "تسجيل الخروج",
+    "completed_visits": "زيارات مكتملة",
+    "years_exp": "سنوات الخبرة",
+    "rating": "التقييم"
+  },
   "provider_app": {
     "welcome_back": "مرحباً بعودتك",
     "online": "متصل",

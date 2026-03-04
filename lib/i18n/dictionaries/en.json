@@ -152,6 +152,21 @@
     "language": "Language",
     "sign_out": "Sign Out"
   },
+  "provider_profile": {
+    "title": "Profile",
+    "credentials": "Credentials & Licenses",
+    "availability": "Availability",
+    "documents": "Documents",
+    "payments": "Payment Settings",
+    "notifications": "Notifications",
+    "help": "Help & Support",
+    "privacy": "Privacy Settings",
+    "language": "Language",
+    "sign_out": "Sign Out",
+    "completed_visits": "Completed Visits",
+    "years_exp": "Years Exp.",
+    "rating": "Rating"
+  },
   "provider_app": {
     "welcome_back": "Welcome back",
     "online": "Online",

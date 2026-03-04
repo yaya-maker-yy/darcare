@@ -9,6 +9,7 @@ interface CardProps {
   active?: boolean;
   glow?: boolean;
   className?: string;
+  onClick?: () => void;
 }
 
 export default function Card({
@@ -17,6 +18,7 @@ export default function Card({
   active = false,
   glow = false,
   className,
+  onClick,
 }: CardProps) {
   return (
     <div
@@ -24,6 +26,7 @@ export default function Card({
         "rounded-2xl bg-white border border-slate-100 shadow-sm p-4",
         active && "border-2 border-brand-600",
         glow && "animate-glow",
+        onClick && "active:bg-slate-50 transition-colors",
         className,
       )}
       style={
@@ -31,6 +34,9 @@ export default function Card({
           ? { borderLeft: `4px solid ${accentColor}` }
           : undefined
       }
+      onClick={onClick}
+      role={onClick ? "button" : undefined}
+      tabIndex={onClick ? 0 : undefined}
     >
       {children}
     </div>
